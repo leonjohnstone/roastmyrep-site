@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Privacy Policy — Roast My Rep</title>
 <style>
-  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 720px; margin: 0 auto; padding: 40px 20px; line-height: 1.6; color: #1a1a1a; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 760px; margin: 0 auto; padding: 40px 20px; line-height: 1.65; color: #1a1a1a; }
   h1 { font-size: 28px; }
   h2 { font-size: 20px; margin-top: 32px; }
   a { color: #FF5E00; }
@@ -14,38 +14,57 @@
 </head>
 <body>
 <h1>Privacy Policy</h1>
-<p class="updated">Last updated: July 2026</p>
+<p class="updated">Last updated: July 13, 2026</p>
 
-<p>Roast My Rep ("the App", "we", "us") is developed by Leon Johnstone. This policy explains what information the App collects, how it's used, and your choices.</p>
+<p>Roast My Rep ("the App", "we", "us") is developed by Leon Johnstone. This policy explains what information the App collects, how it is used, and what choices you have.</p>
 
-<h2>What we collect</h2>
+<h2>What we collect and process</h2>
 <ul>
-  <li><strong>Video you upload:</strong> When you submit a video for analysis, the App extracts a small number of still frames on your device and sends them to our backend, which forwards them to Anthropic's Claude AI API to generate your coaching report. We do not store your video or the extracted frames on our servers — they are used only to generate your report and are not retained afterward. Anthropic's handling of data sent to its API is governed by <a href="https://www.anthropic.com/legal/privacy">Anthropic's own privacy policy</a>.</li>
-  <li><strong>Profile information:</strong> Your name (optional), fitness level, and training goals, if you choose to provide them. This is stored locally on your device only.</li>
-  <li><strong>Analysis history:</strong> Your coaching reports, ratings, and a low-resolution copy of the clip you submitted are stored locally on your device so you can track your progress over time. This data is not uploaded to or stored on our servers.</li>
-  <li><strong>Diagnostic and usage data:</strong> We use Firebase Crashlytics and Firebase Analytics (Google) to help us find and fix bugs and understand overall app usage. This is aggregated and not used to identify you personally, and is not used for advertising.</li>
-  <li><strong>Subscription information:</strong> Subscriptions are purchased and managed entirely through Apple's App Store. We never see your payment details. Apple provides us with a signed transaction receipt that we use only to confirm your subscription is active.</li>
+  <li><strong>Videos and extracted still frames for analysis:</strong> When you choose a video from your photo library for analysis, the App processes the clip on your device and extracts representative still frames. Those still frames, along with related context you provide such as the movement name, selected discipline, and coaching notes, are sent to our backend to generate your coaching report. Our backend is hosted on Cloudflare Workers and currently uses Anthropic's Claude models to produce the analysis. The handling of data by Anthropic is governed by <a href="https://www.anthropic.com/legal/privacy">Anthropic's privacy policy</a>.</li>
+  <li><strong>Profile information:</strong> The App may store information you provide, such as your name, preferred discipline, and persistent coaching notes. This data is stored in the App's data store and may sync across your devices using your iCloud account through CloudKit.</li>
+  <li><strong>Analysis history:</strong> The App stores your analysis results, ratings, movement labels, and related metadata so you can review your history and progress over time. This analysis history may sync across your devices using CloudKit. A low-resolution preview clip generated for a saved analysis is stored locally on your device and is not stored on our servers.</li>
+  <li><strong>Subscription verification information:</strong> If you purchase a subscription through Apple's App Store, Apple provides transaction information that we use solely to verify your subscription status and enforce plan limits. We do not receive your full payment card details.</li>
+  <li><strong>Free-credit abuse prevention data:</strong> For users who access free analyses without a subscription, the App uses Apple's App Attest system to prove requests are coming from a genuine app installation on a real Apple device. This involves sending an App Attest key identifier and signed assertions to our backend so we can enforce free-credit limits and protect the service from abuse.</li>
+  <li><strong>Diagnostic and analytics data:</strong> We use Firebase Crashlytics and Firebase Analytics, provided by Google, to understand app stability and overall usage patterns, such as errors, crashes, and aggregate feature usage. We do not use this data for advertising or ad targeting.</li>
+  <li><strong>Optional feedback submissions:</strong> If you choose to report a problem with an analysis, you may optionally send us your written feedback and, only if you explicitly opt in, a small number of downscaled still images from your clip so we can review what the AI saw. These reports are sent to our backend and stored for follow-up and quality improvement.</li>
 </ul>
 
-<h2>What we don't do</h2>
+<h2>How we use this information</h2>
 <ul>
-  <li>We do not require you to create an account.</li>
-  <li>We do not sell your data.</li>
-  <li>We do not use your data for advertising or ad targeting.</li>
-  <li>We do not share your video, coaching reports, or profile information with anyone other than the AI provider strictly necessary to generate your report (see above).</li>
+  <li>To generate your movement analysis and coaching report.</li>
+  <li>To store and sync your profile and analysis history across your devices, when CloudKit sync is available on your Apple account.</li>
+  <li>To verify subscriptions and enforce free and paid usage limits.</li>
+  <li>To investigate bugs, improve reliability, and improve analysis quality.</li>
+  <li>To review user-filed feedback when you report a wrong or low-quality analysis.</li>
+</ul>
+
+<h2>Where your data is stored</h2>
+<ul>
+  <li><strong>On your device:</strong> The App stores local profile data, analysis history, and locally generated preview clips on your device.</li>
+  <li><strong>In iCloud via CloudKit:</strong> Profile data and analysis history may sync through Apple's CloudKit service using your iCloud account.</li>
+  <li><strong>On our backend:</strong> Analysis requests, subscription verification requests, App Attest verification requests, and optional feedback submissions are processed through our Cloudflare Worker backend. Some limited backend records, such as usage counters, abuse-prevention records, temporary request deduplication records, and feedback submissions, may be stored by us as needed to operate the service.</li>
+  <li><strong>With third-party service providers:</strong> We use Anthropic for AI analysis, Google Firebase Crashlytics and Analytics for diagnostics and analytics, Apple for CloudKit sync, App Store subscription handling, and App Attest, and Cloudflare for backend request handling.</li>
+</ul>
+
+<h2>What we do not do</h2>
+<ul>
+  <li>We do not sell your personal information.</li>
+  <li>We do not use your data for third-party advertising or ad targeting.</li>
+  <li>We do not run a public social feed or expose your private analysis history to other users.</li>
+  <li>We do not store your original uploaded video on our servers as part of the normal analysis flow.</li>
 </ul>
 
 <h2>Your choices</h2>
-<p>Because the App doesn't use accounts, most of your data lives only on your device. You can delete it at any time by deleting individual sessions in the app, or by uninstalling the App, which removes all locally stored data. To cancel your subscription, use the Manage Subscription option in the app's Settings, or manage it directly through your Apple ID subscription settings.</p>
+<p>You can choose whether to submit a video for analysis, whether to provide optional profile or coaching information, and whether to include still images when sending feedback. You can delete saved sessions inside the App. Because some app data may sync through CloudKit, deleting data from the App may also affect synced copies associated with your iCloud account. You can cancel your subscription through the Manage Subscription option in the App or through your Apple ID subscription settings.</p>
 
 <h2>Children's privacy</h2>
-<p>Roast My Rep is not directed at children under 13, and we do not knowingly collect personal information from children under 13.</p>
+<p>Roast My Rep is not directed to children under 13, and we do not knowingly collect personal information from children under 13.</p>
 
 <h2>Changes to this policy</h2>
-<p>We may update this policy from time to time. Material changes will be reflected by an updated "Last updated" date above.</p>
+<p>We may update this policy from time to time. Material changes will be reflected by updating the "Last updated" date at the top of this page.</p>
 
 <h2>Contact</h2>
-<p>Questions about this policy or your data? Contact us at <a href="mailto:leonjohnstone@gmail.com">leonjohnstone@gmail.com</a>.</p>
+<p>If you have questions about this policy or your data, contact us at <a href="mailto:leonjohnstone@gmail.com">leonjohnstone@gmail.com</a>.</p>
 
 </body>
 </html>
