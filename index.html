@@ -1,24 +1,121 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Roast My Rep</title>
-<style>
-  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 720px; margin: 0 auto; padding: 60px 20px; line-height: 1.6; color: #1a1a1a; text-align: center; }
-  h1 { font-size: 32px; }
-  p.tag { color: #555; font-size: 18px; }
-  .links { margin-top: 40px; }
-  .links a { display: inline-block; margin: 0 12px; color: #FF5E00; text-decoration: none; font-weight: 600; }
-</style>
-</head>
-<body>
-<h1>Roast My Rep</h1>
-<p class="tag">Film your rep. Find out how bad it really is.</p>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f7f9ff" />
+    <meta name="description" content="Get roasted. Get better. AI coaching for 35 disciplines. Roast My Rep, on the App Store." />
+    <meta property="og:title" content="Get roasted. Get better." />
+    <meta property="og:description" content="AI coaching for 35 disciplines — brutally honest, actually helpful." />
+    <title>Roast My Rep — Get roasted. Get better.</title>
+    <style>
+      :root {
+        --paper: #f7f9ff;
+        --ink: #0b1526;
+        --muted: #5c6879;
+        --line: rgba(11, 21, 38, 0.1);
+        --red: #eb3a30;
+        --red-shadow: rgba(235, 58, 48, 0.22);
+      }
 
-<div class="links">
-  <a href="/privacy/">Privacy Policy</a>
-  <a href="/support/">Support</a>
-</div>
-</body>
+      * { box-sizing: border-box; }
+      html { background: var(--paper); }
+
+      body {
+        min-height: 100vh;
+        margin: 0;
+        background: var(--paper);
+        color: var(--ink);
+        font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      main {
+        display: grid;
+        min-height: 100svh;
+        place-items: center;
+        padding: 48px 24px;
+      }
+
+      .hero { width: min(100%, 560px); text-align: center; }
+
+      .eyebrow {
+        margin: 0 0 22px;
+        color: var(--muted);
+        font-size: 13px;
+        font-weight: 600;
+        letter-spacing: 0.02em;
+      }
+
+      h1 {
+        margin: 0 auto;
+        max-width: 13ch;
+        font-size: clamp(2.4rem, 7vw, 3.6rem);
+        font-weight: 750;
+        letter-spacing: -0.045em;
+        line-height: 1.05;
+        color: var(--ink);
+      }
+
+      .lede {
+        max-width: 34ch;
+        margin: 20px auto 40px;
+        color: var(--muted);
+        font-size: 1.05rem;
+        line-height: 1.6;
+      }
+
+      .app-badge {
+        border-radius: 14px;
+        box-shadow: 0 16px 34px var(--red-shadow);
+        transition: transform 160ms ease, box-shadow 160ms ease;
+      }
+
+      .app-badge img { display: block; border-radius: 14px; }
+
+      .app-badge:hover { transform: translateY(-2px); box-shadow: 0 20px 40px rgba(235, 58, 48, 0.28); }
+      .app-badge:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; }
+
+      .fine-print { margin: 18px 0 0; color: #93a0b3; font-size: 13px; }
+
+      .brandline {
+        margin-top: 56px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 16px;
+        color: #a3adbd;
+        font-size: 12px;
+      }
+
+      .brandline b { color: var(--ink); font-weight: 700; }
+      .brandline a { color: inherit; text-decoration: none; }
+      .brandline a:hover { color: var(--ink); }
+      .dot-sep { width: 3px; height: 3px; border-radius: 50%; background: currentColor; }
+
+      @media (prefers-reduced-motion: reduce) {
+        * { transition-duration: 0.01ms !important; }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <section class="hero">
+        <p class="eyebrow">AI MOVEMENT COACHING</p>
+        <h1>Get roasted. Get better.</h1>
+        <p class="lede">Brutally honest form feedback — from your own clip.</p>
+
+        <a class="app-badge" href="https://apps.apple.com/us/app/roast-my-rep/id6787280115?itscg=30200&amp;itsct=apps_box_badge&amp;mttnsubad=6787280115" style="display: inline-block;">
+          <img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us?releaseDate=1784505600" alt="Download on the App Store" style="width: 245px; height: 82px; vertical-align: middle; object-fit: contain;" />
+        </a>
+        <p class="fine-print">Free to download · iPhone &amp; iPad</p>
+
+        <div class="brandline">
+          <b>ROAST MY REP</b>
+          <span class="dot-sep" aria-hidden="true"></span>
+          <a href="https://roastmyrep.com/privacy">Privacy</a>
+        </div>
+      </section>
+    </main>
+  </body>
 </html>
